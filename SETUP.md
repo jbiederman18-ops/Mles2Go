@@ -28,7 +28,7 @@ Open the **Photos** tab on your writing page.
 - **From your phone:** choose any number of photos. They upload a few at a time, so keep the page open until it finishes.
 - **From a Google Drive folder:** paste a folder link. Good for big albums. Run it again after adding more photos; ones already placed are skipped.
 
-Each photo goes to a random day, from tomorrow through February 19, that doesn't have a photo yet. A day with a photo but no note borrows one of your backup notes until you write one. To swap a photo on a special day, open that day and tap **Change photo** or **Remove photo**.
+Each photo goes to a random day, from tomorrow through February 12, that doesn't have a photo yet. A day with a photo but no note borrows one of your backup notes until you write one. To swap a photo on a special day, open that day and tap **Change photo** or **Remove photo**.
 
 Placed photos are shared as "anyone with the link can view," the same as single uploads, so the app can show them. The links aren't listed anywhere.
 
