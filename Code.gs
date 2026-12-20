@@ -5,7 +5,7 @@
 
 const ADMIN_PIN = 'CHANGE-ME';   // pick your PIN, then run setup()
 const START = '2026-09-17';
-const DUE = '2027-02-12';
+const DUE = '2027-02-19';
 
 /* ---------- One-time setup ---------- */
 
