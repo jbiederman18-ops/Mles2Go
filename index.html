@@ -180,7 +180,8 @@ textarea{resize:vertical;line-height:1.5}
 /* ---------- Settings ---------- */
 const API_URL = 'https://script.google.com/macros/s/AKfycbxE3bde1pWmP1Vq6w193HSa_bFbW31jUlpFHpehmvIz1J51VOvK1-WoBXM2oE0klVM0/exec';
 const START = '2026-09-17';
-const DUE = '2027-02-12';
+const DUE = '2027-02-12'; // scheduled c-section: countdown and daily notes end here
+const GEST_DUE = '2027-02-19'; // actual due date: used only for the week count
 const NAME = 'Maria';
 
 const HOLIDAYS = {
@@ -188,7 +189,7 @@ const HOLIDAYS = {
   '2026-12-25': 'Christmas',
   '2026-12-31': 'New Year’s Eve',
   '2027-01-01': 'New Year’s Day',
-  '2027-02-12': 'Due date'
+  '2027-02-12': 'The big day'
 };
 const FRUIT = {13:'a lemon',14:'a nectarine',15:'an apple',16:'an avocado',17:'a pear',18:'a bell pepper',19:'a mango',20:'a banana',21:'a carrot',22:'a spaghetti squash',23:'a large mango',24:'an ear of corn',25:'a rutabaga',26:'a bunch of scallions',27:'a head of cauliflower',28:'an eggplant',29:'a butternut squash',30:'a head of cabbage',31:'a coconut',32:'a jicama',33:'a pineapple',34:'a cantaloupe',35:'a honeydew melon',36:'a head of romaine lettuce',37:'a bunch of Swiss chard',38:'a leek',39:'a mini watermelon',40:'a small pumpkin'};
 
@@ -294,7 +295,7 @@ function renderHome() {
   const total = diffDays(START, DUE);
   const left = Math.max(0, diffDays(today, DUE));
   const frac = Math.min(1, Math.max(0, diffDays(START, today) / total));
-  const gest = 280 - diffDays(today, DUE);
+  const gest = 280 - diffDays(today, GEST_DUE);
   const wk = Math.floor(gest / 7), wd = gest % 7;
   const arrived = feed.arrival && feed.arrival.arrived;
 
